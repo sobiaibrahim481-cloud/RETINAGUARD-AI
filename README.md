@@ -1,6 +1,8 @@
 # RetinaGuard AI
 
 An AI-powered ophthalmic screening web application for multi-class retinal fundus image analysis (**Cataract**, **Diabetic Retinopathy**, **Glaucoma**, and **Normal / Healthy Retina**), featuring explainable **Grad-CAM** heatmaps, **CLAHE** vessel enhancement, confidence-aware risk triage, screening history persistence, and downloadable clinical **PDF reports**.
+## Live Backend & Model Training Notebook
+- **Google Colab (PyTorch DenseNet121 + FastAPI):** [Open in Google Colab](https://colab.research.google.com/drive/1csfF6ejZeDWiRjllj4jmvNXU-uRaDdip?usp=sharing)
 
 ## Tech Stack
 - **React 18 + Vite**
