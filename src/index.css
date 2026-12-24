@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-teal-primary: #0d9488;
+  --color-teal-dark: #0f766e;
+  --color-medical-blue: #0284c7;
+  --color-mint-surface: #effaf8;
+  --color-slate-ink: #0f172a;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #f8fbfb;
+    color: #0f172a;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Soft clinical hero wash matching reference healthcare aesthetic */
+.hero-mint-gradient {
+  background:
+    radial-gradient(60% 70% at 78% 46%, rgba(153, 246, 228, 0.36) 0%, rgba(204, 251, 241, 0.16) 45%, rgba(248, 251, 251, 0) 78%),
+    radial-gradient(45% 55% at 15% 15%, rgba(186, 230, 253, 0.22) 0%, rgba(248, 251, 251, 0) 70%),
+    linear-gradient(135deg, #f3fcfa 0%, #f8fbfb 52%, #edf8f6 100%);
+}
+
+/* Subtle glassmorphism card styling */
+.glass-card {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(203, 213, 225, 0.55);
+  box-shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.03);
+}
+
+.clinical-card {
+  background: #ffffff;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: 0 12px 32px -16px rgba(13, 148, 136, 0.10), 0 2px 6px -2px rgba(15, 23, 42, 0.04);
+}
+
+.clinical-card-hover {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.clinical-card-hover:hover {
+  transform: translateY(-2px);
+  border-color: rgba(13, 148, 136, 0.32);
+  box-shadow: 0 18px 40px -18px rgba(13, 148, 136, 0.18), 0 4px 12px -4px rgba(15, 23, 42, 0.06);
+}
+
+/* Precision scanning animations for hero iris reticle */
+@keyframes slow-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes slow-spin-reverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes scan-pulse {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.99);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.015);
+  }
+}
+
+@keyframes scan-line {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.85;
+  }
+  85% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+}
+
+.animate-slow-spin {
+  animation: slow-spin 42s linear infinite;
+}
+
+.animate-slow-spin-reverse {
+  animation: slow-spin-reverse 56s linear infinite;
+}
+
+.animate-scan-pulse {
+  animation: scan-pulse 4.5s ease-in-out infinite;
+}
+
+.animate-scan-line {
+  animation: scan-line 2.4s ease-in-out infinite;
+}
+
+/* Custom sleek range slider for Grad-CAM opacity */
+input[type="range"].clinical-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #ccfbf1 0%, #0d9488 100%);
+  outline: none;
+}
+
+input[type="range"].clinical-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 3px solid #0d9488;
+  box-shadow: 0 2px 6px rgba(13, 148, 136, 0.35);
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+input[type="range"].clinical-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+  box-shadow: 0 3px 10px rgba(13, 148, 136, 0.45);
+}
+
+input[type="range"].clinical-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 3px solid #0d9488;
+  box-shadow: 0 2px 6px rgba(13, 148, 136, 0.35);
+  cursor: pointer;
+}
