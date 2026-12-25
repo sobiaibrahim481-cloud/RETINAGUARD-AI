@@ -3,7 +3,10 @@
 An AI-powered ophthalmic screening web application for multi-class retinal fundus image analysis (**Cataract**, **Diabetic Retinopathy**, **Glaucoma**, and **Normal / Healthy Retina**), featuring explainable **Grad-CAM** heatmaps, **CLAHE** vessel enhancement, confidence-aware risk triage, screening history persistence, and downloadable clinical **PDF reports**.
 ## Live Backend & Model Training Notebook
 - **Google Colab (PyTorch DenseNet121 + FastAPI):** [Open in Google Colab](https://colab.research.google.com/drive/1csfF6ejZeDWiRjllj4jmvNXU-uRaDdip?usp=sharing)
-
+## Dataset
+* **Dataset Name:** Eye Diseases Classification (4 classes: Cataract, Diabetic Retinopathy, Glaucoma, Normal — 4,217 images)
+* **Source:** Kaggle (`gunavenkatdoddi/eye-diseases-classification`)
+* **Link:** https://www.kaggle.com/datasets/gunavenkatdoddi/eye-diseases-classification
 ## Tech Stack
 - **React 18 + Vite**
 - **Tailwind CSS v4**
