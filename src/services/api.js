@@ -35,7 +35,7 @@ import { DISEASE_GUIDE } from '../data/diseases';
 // >>> CONNECTED TO YOUR LIVE COLAB CLOUDFLARE BACKEND <<<
 export const API_BASE_URL =
   import.meta.env.VITE_API_BASE_URL ||
-  'https://pci-emissions-handling-novel.trycloudflare.com';
+  'https://suppliers-dividend-metropolitan-hiring.trycloudflare.com';
 
 // Live backend mode enabled
 export const USE_MOCK_FALLBACK = false;
